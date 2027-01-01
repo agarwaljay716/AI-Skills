@@ -1,0 +1,37 @@
+/*
+ * Original example for AI-Skills (design-systems skill).
+ * Pattern: semantic tokens (intent names) defined once; components consume
+ * semantics only. Switching [data-theme='dark'] re-themes everything.
+ * Requires Tailwind CSS v4 (@theme) or plain CSS variables in any stack.
+ */
+
+@theme {
+  /* Primitives (raw values — components must NOT reference these directly) */
+  --color-slate-900: oklch(0.21 0.01 240);
+  --color-slate-100: oklch(0.95 0.01 240);
+  --color-brand-600: oklch(0.55 0.22 264);
+  --color-brand-400: oklch(0.72 0.18 264);
+
+  /* Semantic tokens (what components use) */
+  --color-surface: oklch(1 0 0);
+  --color-on-surface: var(--color-slate-900);
+  --color-primary: var(--color-brand-600);
+  --color-on-primary: oklch(1 0 0);
+  --color-border: oklch(0.87 0.01 240);
+  --radius-card: 0.75rem;
+}
+
+:root[data-theme='dark'] {
+  --color-surface: oklch(0.18 0.01 240);
+  --color-on-surface: var(--color-slate-100);
+  --color-primary: var(--color-brand-400);
+  --color-on-primary: oklch(0.16 0.02 264);
+  --color-border: oklch(0.32 0.01 240);
+}
+
+/* Usage in markup (Tailwind classes):
+   <section class="bg-surface text-on-surface rounded-(--radius-card)">
+     <button class="bg-primary text-on-primary">Save</button>
+   </section>
+   Toggle with: document.documentElement.dataset.theme = 'dark'
+*/
