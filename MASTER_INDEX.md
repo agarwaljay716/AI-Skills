@@ -43,11 +43,11 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 | --- | --- | --- | --- |
 | 9 | [aceternity/ui](https://github.com/aceternity/ui) | [`repositories/ui-ux/aceternity-ui.md`](repositories/ui-ux/aceternity-ui.md) | Unavailable (404) |
 | 10 | [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) | [`repositories/ui-ux/motion-primitives.md`](repositories/ui-ux/motion-primitives.md) | Done |
-| 11 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | `repositories/ui-ux/radix-primitives.md` | Pending |
-| 12 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | `repositories/ui-ux/daisyui.md` | Pending |
-| 13 | [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | `repositories/ui-ux/tremor.md` | Pending |
-| 14 | [mantinedev/mantine](https://github.com/mantinedev/mantine) | `repositories/ui-ux/mantine.md` | Pending |
-| 15 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | `repositories/ui-ux/ant-design.md` | Pending |
+| 11 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | `[repositories/ui-ux/radix-primitives.md](repositories/ui-ux/radix-primitives.md) | Pending |
+| 12 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | `[repositories/ui-ux/daisyui.md](repositories/ui-ux/daisyui.md) | Pending |
+| 13 | [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | `[repositories/ui-ux/tremor.md](repositories/ui-ux/tremor.md) | Pending |
+| 14 | [mantinedev/mantine](https://github.com/mantinedev/mantine) | `[repositories/ui-ux/mantine.md](repositories/ui-ux/mantine.md) | Pending |
+| 15 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | `[repositories/ui-ux/ant-design.md](repositories/ui-ux/ant-design.md) | Pending |
 | 16 | [nextui-org/nextui](https://github.com/nextui-org/nextui) | `repositories/ui-ux/nextui.md` | Pending |
 
 ### Animation and 3D engineering
