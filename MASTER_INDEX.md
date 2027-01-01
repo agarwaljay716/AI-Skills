@@ -67,11 +67,11 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 25 | [supabase/supabase](https://github.com/supabase/supabase) | `repositories/backend/supabase.md` | Pending |
-| 26 | [trpc/trpc](https://github.com/trpc/trpc) | `repositories/backend/trpc.md` | Pending |
-| 27 | [prisma/prisma](https://github.com/prisma/prisma) | `repositories/backend/prisma.md` | Pending |
-| 28 | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | `repositories/backend/drizzle-orm.md` | Pending |
-| 29 | [fastify/fastify](https://github.com/fastify/fastify) | `repositories/backend/fastify.md` | Pending |
+| 25 | [supabase/supabase](https://github.com/supabase/supabase) | `[repositories/backend/supabase.md](repositories/backend/supabase.md) | Done |
+| 26 | [trpc/trpc](https://github.com/trpc/trpc) | `[repositories/backend/trpc.md](repositories/backend/trpc.md) | Done |
+| 27 | [prisma/prisma](https://github.com/prisma/prisma) | `[repositories/backend/prisma.md](repositories/backend/prisma.md) | Done |
+| 28 | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | `[repositories/backend/drizzle-orm.md](repositories/backend/drizzle-orm.md) | Done |
+| 29 | [fastify/fastify](https://github.com/fastify/fastify) | `[repositories/backend/fastify.md](repositories/backend/fastify.md) | Done |
 | 30 | [nestjs/nest](https://github.com/nestjs/nest) | `repositories/backend/nest.md` | Pending |
 | 31 | [strapi/strapi](https://github.com/strapi/strapi) | `repositories/backend/strapi.md` | Pending |
 | 32 | [hasura/graphql-engine](https://github.com/hasura/graphql-engine) | `repositories/backend/hasura.md` | Pending |

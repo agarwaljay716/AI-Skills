@@ -19,7 +19,7 @@ Last updated: 2027-01-01
 | 3 | radix-ui/primitives, saadeghi/daisyui, tremorlabs/tremor, mantinedev/mantine, ant-design/ant-design | 5/5 | 0/15 | 0 | Analyses complete |
 | 4 | nextui-org/nextui (heroui-inc/heroui), motiondivision/motion, pmndrs/react-three-fiber, pmndrs/drei, pmndrs/zustand | 5/5 | 0/15 | 0 | Analyses complete |
 | 5 | greensock/GSAP, three-types/three-ts-types, mrdoob/three.js, locomotivemtl/locomotive-scroll | 4/4 (animation-3d category complete) | 0/15 | 0 | Analyses complete |
-| 6 | supabase/supabase, trpc/trpc, prisma/prisma, drizzle-team/drizzle-orm, fastify/fastify | 0/5 | — | — | Not started |
+| 6 | supabase/supabase, trpc/trpc, prisma/prisma (prisma/orm), drizzle-team/drizzle-orm, fastify/fastify | 5/5 | 0/15 | 0 | Analyses complete |
 | 7 | nestjs/nest, strapi/strapi, hasura/graphql-engine + synthesis | 0/5 | — | — | Not started |
 | 8 | microsoft/vscode, biomejs/biome, eslint/eslint, prettier/prettier, vercel/turborepo | 0/5 | — | — | Not started |
 | 9 | changesets/changesets, BuilderIO/builder, withastro/astro + synthesis | 0/5 | — | — | Not started |
