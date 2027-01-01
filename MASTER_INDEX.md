@@ -72,9 +72,9 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 | 27 | [prisma/prisma](https://github.com/prisma/prisma) | `[repositories/backend/prisma.md](repositories/backend/prisma.md) | Done |
 | 28 | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | `[repositories/backend/drizzle-orm.md](repositories/backend/drizzle-orm.md) | Done |
 | 29 | [fastify/fastify](https://github.com/fastify/fastify) | `[repositories/backend/fastify.md](repositories/backend/fastify.md) | Done |
-| 30 | [nestjs/nest](https://github.com/nestjs/nest) | `repositories/backend/nest.md` | Pending |
-| 31 | [strapi/strapi](https://github.com/strapi/strapi) | `repositories/backend/strapi.md` | Pending |
-| 32 | [hasura/graphql-engine](https://github.com/hasura/graphql-engine) | `repositories/backend/hasura.md` | Pending |
+| 30 | [nestjs/nest](https://github.com/nestjs/nest) | `[repositories/backend/nest.md](repositories/backend/nest.md) | Done |
+| 31 | [strapi/strapi](https://github.com/strapi/strapi) | `[repositories/backend/strapi.md](repositories/backend/strapi.md) | Done |
+| 32 | [hasura/graphql-engine](https://github.com/hasura/graphql-engine) | `[repositories/backend/hasura.md](repositories/backend/hasura.md) | Done |
 
 ### Developer tools and engineering
 
