@@ -33,16 +33,16 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 | 3 | [vitejs/vite](https://github.com/vitejs/vite) | [`repositories/frontend/vite.md`](repositories/frontend/vite.md) | Done |
 | 4 | [vuejs/core](https://github.com/vuejs/core) | [`repositories/frontend/vue-core.md`](repositories/frontend/vue-core.md) | Done |
 | 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | [`repositories/frontend/svelte.md`](repositories/frontend/svelte.md) | Done |
-| 6 | [remix-run/react-router](https://github.com/remix-run/react-router) | `repositories/frontend/react-router.md` | Pending |
-| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | `repositories/frontend/tailwindcss.md` | Pending |
-| 8 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | `repositories/frontend/shadcn-ui.md` | Pending |
+| 6 | [remix-run/react-router](https://github.com/remix-run/react-router) | [`repositories/frontend/react-router.md`](repositories/frontend/react-router.md) | Done |
+| 7 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | [`repositories/frontend/tailwindcss.md`](repositories/frontend/tailwindcss.md) | Done |
+| 8 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | [`repositories/frontend/shadcn-ui.md`](repositories/frontend/shadcn-ui.md) | Done |
 
 ### UI/UX and component engineering
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 9 | [aceternity/ui](https://github.com/aceternity/ui) | `repositories/ui-ux/aceternity-ui.md` | Unavailable (404) |
-| 10 | [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) | `repositories/ui-ux/motion-primitives.md` | Pending |
+| 9 | [aceternity/ui](https://github.com/aceternity/ui) | [`repositories/ui-ux/aceternity-ui.md`](repositories/ui-ux/aceternity-ui.md) | Unavailable (404) |
+| 10 | [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) | [`repositories/ui-ux/motion-primitives.md`](repositories/ui-ux/motion-primitives.md) | Done |
 | 11 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | `repositories/ui-ux/radix-primitives.md` | Pending |
 | 12 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | `repositories/ui-ux/daisyui.md` | Pending |
 | 13 | [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | `repositories/ui-ux/tremor.md` | Pending |
