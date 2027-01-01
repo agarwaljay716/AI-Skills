@@ -23,7 +23,7 @@ This file tracks what is **not** verified, unavailable, or deliberately out of s
 
 ## Skills not yet authored
 
-All 15 skills are pending; this section will be updated as each is completed.
+None — all 15 `SKILL.md` files are complete. Remaining depth gaps are listed above (snapshot-date drift, representative-file depth on very large monorepos, licence verification for GSAP/three-ts-types/Strapi/Astro).
 
 ## Domains outside the 40 reference repositories
 

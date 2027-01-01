@@ -2,25 +2,25 @@
 
 The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](AGENT_INSTRUCTIONS.md) for the retrieval protocol.
 
-## Skills (15 planned)
+## Skills (15)
 
 | Skill | File | Status |
 | --- | --- | --- |
-| frontend-engineering | [`skills/frontend-engineering/SKILL.md`](skills/frontend-engineering/SKILL.md) | Planned |
-| react-development | [`skills/react-development/SKILL.md`](skills/react-development/SKILL.md) | Planned |
-| nextjs-development | [`skills/nextjs-development/SKILL.md`](skills/nextjs-development/SKILL.md) | Planned |
-| ui-ux-design | [`skills/ui-ux-design/SKILL.md`](skills/ui-ux-design/SKILL.md) | Planned |
-| design-systems | [`skills/design-systems/SKILL.md`](skills/design-systems/SKILL.md) | Planned |
-| animation-engineering | [`skills/animation-engineering/SKILL.md`](skills/animation-engineering/SKILL.md) | Planned |
-| threejs-webgl | [`skills/threejs-webgl/SKILL.md`](skills/threejs-webgl/SKILL.md) | Planned |
-| backend-engineering | [`skills/backend-engineering/SKILL.md`](skills/backend-engineering/SKILL.md) | Planned |
-| database-engineering | [`skills/database-engineering/SKILL.md`](skills/database-engineering/SKILL.md) | Planned |
-| api-development | [`skills/api-development/SKILL.md`](skills/api-development/SKILL.md) | Planned |
-| cybersecurity | [`skills/cybersecurity/SKILL.md`](skills/cybersecurity/SKILL.md) | Planned |
-| performance-optimization | [`skills/performance-optimization/SKILL.md`](skills/performance-optimization/SKILL.md) | Planned |
-| software-architecture | [`skills/software-architecture/SKILL.md`](skills/software-architecture/SKILL.md) | Planned |
-| testing-debugging | [`skills/testing-debugging/SKILL.md`](skills/testing-debugging/SKILL.md) | Planned |
-| devops-automation | [`skills/devops-automation/SKILL.md`](skills/devops-automation/SKILL.md) | Planned |
+| frontend-engineering | [`skills/frontend-engineering/SKILL.md`](skills/frontend-engineering/SKILL.md) | Done |
+| react-development | [`skills/react-development/SKILL.md`](skills/react-development/SKILL.md) | Done |
+| nextjs-development | [`skills/nextjs-development/SKILL.md`](skills/nextjs-development/SKILL.md) | Done |
+| ui-ux-design | [`skills/ui-ux-design/SKILL.md`](skills/ui-ux-design/SKILL.md) | Done |
+| design-systems | [`skills/design-systems/SKILL.md`](skills/design-systems/SKILL.md) | Done |
+| animation-engineering | [`skills/animation-engineering/SKILL.md`](skills/animation-engineering/SKILL.md) | Done |
+| threejs-webgl | [`skills/threejs-webgl/SKILL.md`](skills/threejs-webgl/SKILL.md) | Done |
+| backend-engineering | [`skills/backend-engineering/SKILL.md`](skills/backend-engineering/SKILL.md) | Done |
+| database-engineering | [`skills/database-engineering/SKILL.md`](skills/database-engineering/SKILL.md) | Done |
+| api-development | [`skills/api-development/SKILL.md`](skills/api-development/SKILL.md) | Done |
+| cybersecurity | [`skills/cybersecurity/SKILL.md`](skills/cybersecurity/SKILL.md) | Done |
+| performance-optimization | [`skills/performance-optimization/SKILL.md`](skills/performance-optimization/SKILL.md) | Done |
+| software-architecture | [`skills/software-architecture/SKILL.md`](skills/software-architecture/SKILL.md) | Done |
+| testing-debugging | [`skills/testing-debugging/SKILL.md`](skills/testing-debugging/SKILL.md) | Done |
+| devops-automation | [`skills/devops-automation/SKILL.md`](skills/devops-automation/SKILL.md) | Done |
 
 ## Repository analyses (40)
 
@@ -93,17 +93,17 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 
 | Guide | Status |
 | --- | --- |
-| [`architecture-patterns/rendering-strategies.md`](architecture-patterns/rendering-strategies.md) | Pending |
-| [`architecture-patterns/orm-design.md`](architecture-patterns/orm-design.md) | Pending |
-| [`architecture-patterns/component-architectures.md`](architecture-patterns/component-architectures.md) | Pending |
-| [`architecture-patterns/animation-approaches.md`](architecture-patterns/animation-approaches.md) | Pending |
-| [`architecture-patterns/backend-architectures.md`](architecture-patterns/backend-architectures.md) | Pending |
-| [`design-patterns/README.md`](design-patterns/README.md) | Pending |
-| [`performance/README.md`](performance/README.md) | Pending |
-| [`security/README.md`](security/README.md) | Pending |
-| [`testing/README.md`](testing/README.md) | Pending |
-| [`case-studies/README.md`](case-studies/README.md) | Pending |
-| [`code-examples/README.md`](code-examples/README.md) | Pending |
+| [`architecture-patterns/rendering-strategies.md`](architecture-patterns/rendering-strategies.md) | Done |
+| [`architecture-patterns/orm-design.md`](architecture-patterns/orm-design.md) | Done |
+| [`architecture-patterns/component-architectures.md`](architecture-patterns/component-architectures.md) | Done |
+| [`architecture-patterns/animation-approaches.md`](architecture-patterns/animation-approaches.md) | Done |
+| [`architecture-patterns/backend-architectures.md`](architecture-patterns/backend-architectures.md) | Done |
+| [`design-patterns/README.md`](design-patterns/README.md) | Done |
+| [`performance/README.md`](performance/README.md) | Done |
+| [`security/README.md`](security/README.md) | Done |
+| [`testing/README.md`](testing/README.md) | Done |
+| [`case-studies/README.md`](case-studies/README.md) | Done |
+| [`code-examples/README.md`](code-examples/README.md) | Done |
 
 ## Progress and status
 

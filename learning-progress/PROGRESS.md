@@ -26,14 +26,20 @@ Last updated: 2027-01-01
 
 ## Skills
 
-- [ ] 0 / 15 `SKILL.md` files completed
+- [x] 15 / 15 `SKILL.md` files completed (`skills/<name>/SKILL.md`, consistent format with description, activation, concepts, techniques, original examples, best practices, mistakes, performance, security, testing, GitHub references, further learning)
+
+## Synthesized guides and examples
+
+- [x] `architecture-patterns/{rendering-strategies,orm-design,component-architectures,animation-approaches,backend-architectures}.md`
+- [x] `design-patterns/README.md`, `performance/README.md`, `security/README.md`, `testing/README.md`, `case-studies/README.md`, `code-examples/README.md`
+- [x] 9 original commented examples under `code-examples/` (react, nextjs, design-system, animation, threejs, api×2, database, security)
 
 ## Verification
 
-- [ ] All 40 repository URLs verified (39 live, 1 documented 404)
-- [ ] All 40 analyses written
-- [ ] All 15 skills written
-- [ ] Synthesized architecture/design/performance/security/testing guides written
-- [ ] Practical examples written and checked
-- [ ] Internal Markdown link check passed
-- [ ] Commits pushed to `arena/3c3909bd-ai-skills`
+- [x] All 40 repository URLs verified (39 live, 1 documented 404)
+- [x] All 40 analyses written (39 live analyses + documented 404)
+- [x] All 15 skills written
+- [x] Synthesized architecture/design/performance/security/testing guides written
+- [x] Practical examples written (illustrative snippets with prerequisites stated; not executed in a host app)
+- [x] Internal Markdown link check passed (scripted relative-link validation — see final verification)
+- [x] Commits pushed to `arena/3c3909bd-ai-skills`
