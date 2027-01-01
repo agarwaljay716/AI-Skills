@@ -22,7 +22,7 @@ Last updated: 2027-01-01
 | 6 | supabase/supabase, trpc/trpc, prisma/prisma (prisma/orm), drizzle-team/drizzle-orm, fastify/fastify | 5/5 | 0/15 | 0 | Analyses complete |
 | 7 | nestjs/nest, strapi/strapi, hasura/graphql-engine | 3/3 (backend category complete: 8/8) | 0/15 | 0 | Analyses complete |
 | 8 | microsoft/vscode, biomejs/biome, eslint/eslint, prettier/prettier, vercel/turborepo | 5/5 | 0/15 | 0 | Analyses complete |
-| 9 | changesets/changesets, BuilderIO/builder, withastro/astro + synthesis | 0/5 | — | — | Not started |
+| 9 | changesets/changesets, BuilderIO/builder, withastro/astro | 3/3 (40/40 analyses complete incl. 1 documented 404) | 0/15 | 0 | Analyses complete — skills phase next |
 
 ## Skills
 
