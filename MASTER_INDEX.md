@@ -43,51 +43,51 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 | --- | --- | --- | --- |
 | 9 | [aceternity/ui](https://github.com/aceternity/ui) | [`repositories/ui-ux/aceternity-ui.md`](repositories/ui-ux/aceternity-ui.md) | Unavailable (404) |
 | 10 | [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) | [`repositories/ui-ux/motion-primitives.md`](repositories/ui-ux/motion-primitives.md) | Done |
-| 11 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | `[repositories/ui-ux/radix-primitives.md](repositories/ui-ux/radix-primitives.md) | Pending |
-| 12 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | `[repositories/ui-ux/daisyui.md](repositories/ui-ux/daisyui.md) | Pending |
-| 13 | [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | `[repositories/ui-ux/tremor.md](repositories/ui-ux/tremor.md) | Pending |
-| 14 | [mantinedev/mantine](https://github.com/mantinedev/mantine) | `[repositories/ui-ux/mantine.md](repositories/ui-ux/mantine.md) | Pending |
-| 15 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | `[repositories/ui-ux/ant-design.md](repositories/ui-ux/ant-design.md) | Pending |
-| 16 | [nextui-org/nextui](https://github.com/nextui-org/nextui) | `[repositories/ui-ux/nextui.md](repositories/ui-ux/nextui.md) | Done |
+| 11 | [radix-ui/primitives](https://github.com/radix-ui/primitives) | [`repositories/ui-ux/radix-primitives.md`](repositories/ui-ux/radix-primitives.md) | Done |
+| 12 | [saadeghi/daisyui](https://github.com/saadeghi/daisyui) | [`repositories/ui-ux/daisyui.md`](repositories/ui-ux/daisyui.md) | Done |
+| 13 | [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | [`repositories/ui-ux/tremor.md`](repositories/ui-ux/tremor.md) | Done |
+| 14 | [mantinedev/mantine](https://github.com/mantinedev/mantine) | [`repositories/ui-ux/mantine.md`](repositories/ui-ux/mantine.md) | Done |
+| 15 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | [`repositories/ui-ux/ant-design.md`](repositories/ui-ux/ant-design.md) | Done |
+| 16 | [nextui-org/nextui](https://github.com/nextui-org/nextui) | [`repositories/ui-ux/nextui.md`](repositories/ui-ux/nextui.md) | Done |
 
 ### Animation and 3D engineering
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 17 | [motiondivision/motion](https://github.com/motiondivision/motion) | `[repositories/animation-3d/motion.md](repositories/animation-3d/motion.md) | Done |
-| 18 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | `[repositories/animation-3d/react-three-fiber.md](repositories/animation-3d/react-three-fiber.md) | Done |
-| 19 | [pmndrs/drei](https://github.com/pmndrs/drei) | `[repositories/animation-3d/drei.md](repositories/animation-3d/drei.md) | Done |
-| 20 | [pmndrs/zustand](https://github.com/pmndrs/zustand) | `[repositories/animation-3d/zustand.md](repositories/animation-3d/zustand.md) | Done |
-| 21 | [greensock/GSAP](https://github.com/greensock/GSAP) | `[repositories/animation-3d/gsap.md](repositories/animation-3d/gsap.md) | Done |
-| 22 | [three-types/three-ts-types](https://github.com/three-types/three-ts-types) | `[repositories/animation-3d/three-ts-types.md](repositories/animation-3d/three-ts-types.md) | Done |
-| 23 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | `[repositories/animation-3d/threejs.md](repositories/animation-3d/threejs.md) | Done |
-| 24 | [locomotivemtl/locomotive-scroll](https://github.com/locomotivemtl/locomotive-scroll) | `[repositories/animation-3d/locomotive-scroll.md](repositories/animation-3d/locomotive-scroll.md) | Done |
+| 17 | [motiondivision/motion](https://github.com/motiondivision/motion) | [`repositories/animation-3d/motion.md`](repositories/animation-3d/motion.md) | Done |
+| 18 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | [`repositories/animation-3d/react-three-fiber.md`](repositories/animation-3d/react-three-fiber.md) | Done |
+| 19 | [pmndrs/drei](https://github.com/pmndrs/drei) | [`repositories/animation-3d/drei.md`](repositories/animation-3d/drei.md) | Done |
+| 20 | [pmndrs/zustand](https://github.com/pmndrs/zustand) | [`repositories/animation-3d/zustand.md`](repositories/animation-3d/zustand.md) | Done |
+| 21 | [greensock/GSAP](https://github.com/greensock/GSAP) | [`repositories/animation-3d/gsap.md`](repositories/animation-3d/gsap.md) | Done |
+| 22 | [three-types/three-ts-types](https://github.com/three-types/three-ts-types) | [`repositories/animation-3d/three-ts-types.md`](repositories/animation-3d/three-ts-types.md) | Done |
+| 23 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | [`repositories/animation-3d/threejs.md`](repositories/animation-3d/threejs.md) | Done |
+| 24 | [locomotivemtl/locomotive-scroll](https://github.com/locomotivemtl/locomotive-scroll) | [`repositories/animation-3d/locomotive-scroll.md`](repositories/animation-3d/locomotive-scroll.md) | Done |
 
 ### Backend engineering
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 25 | [supabase/supabase](https://github.com/supabase/supabase) | `[repositories/backend/supabase.md](repositories/backend/supabase.md) | Done |
-| 26 | [trpc/trpc](https://github.com/trpc/trpc) | `[repositories/backend/trpc.md](repositories/backend/trpc.md) | Done |
-| 27 | [prisma/prisma](https://github.com/prisma/prisma) | `[repositories/backend/prisma.md](repositories/backend/prisma.md) | Done |
-| 28 | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | `[repositories/backend/drizzle-orm.md](repositories/backend/drizzle-orm.md) | Done |
-| 29 | [fastify/fastify](https://github.com/fastify/fastify) | `[repositories/backend/fastify.md](repositories/backend/fastify.md) | Done |
-| 30 | [nestjs/nest](https://github.com/nestjs/nest) | `[repositories/backend/nest.md](repositories/backend/nest.md) | Done |
-| 31 | [strapi/strapi](https://github.com/strapi/strapi) | `[repositories/backend/strapi.md](repositories/backend/strapi.md) | Done |
-| 32 | [hasura/graphql-engine](https://github.com/hasura/graphql-engine) | `[repositories/backend/hasura.md](repositories/backend/hasura.md) | Done |
+| 25 | [supabase/supabase](https://github.com/supabase/supabase) | [`repositories/backend/supabase.md`](repositories/backend/supabase.md) | Done |
+| 26 | [trpc/trpc](https://github.com/trpc/trpc) | [`repositories/backend/trpc.md`](repositories/backend/trpc.md) | Done |
+| 27 | [prisma/prisma](https://github.com/prisma/prisma) | [`repositories/backend/prisma.md`](repositories/backend/prisma.md) | Done |
+| 28 | [drizzle-team/drizzle-orm](https://github.com/drizzle-team/drizzle-orm) | [`repositories/backend/drizzle-orm.md`](repositories/backend/drizzle-orm.md) | Done |
+| 29 | [fastify/fastify](https://github.com/fastify/fastify) | [`repositories/backend/fastify.md`](repositories/backend/fastify.md) | Done |
+| 30 | [nestjs/nest](https://github.com/nestjs/nest) | [`repositories/backend/nest.md`](repositories/backend/nest.md) | Done |
+| 31 | [strapi/strapi](https://github.com/strapi/strapi) | [`repositories/backend/strapi.md`](repositories/backend/strapi.md) | Done |
+| 32 | [hasura/graphql-engine](https://github.com/hasura/graphql-engine) | [`repositories/backend/hasura.md`](repositories/backend/hasura.md) | Done |
 
 ### Developer tools and engineering
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 33 | [microsoft/vscode](https://github.com/microsoft/vscode) | `[repositories/developer-tools/vscode.md](repositories/developer-tools/vscode.md) | Done |
-| 34 | [biomejs/biome](https://github.com/biomejs/biome) | `[repositories/developer-tools/biome.md](repositories/developer-tools/biome.md) | Done |
-| 35 | [eslint/eslint](https://github.com/eslint/eslint) | `[repositories/developer-tools/eslint.md](repositories/developer-tools/eslint.md) | Done |
-| 36 | [prettier/prettier](https://github.com/prettier/prettier) | `[repositories/developer-tools/prettier.md](repositories/developer-tools/prettier.md) | Done |
-| 37 | [vercel/turborepo](https://github.com/vercel/turborepo) | `[repositories/developer-tools/turborepo.md](repositories/developer-tools/turborepo.md) | Done |
-| 38 | [changesets/changesets](https://github.com/changesets/changesets) | `[repositories/developer-tools/changesets.md](repositories/developer-tools/changesets.md) | Done |
-| 39 | [BuilderIO/builder](https://github.com/BuilderIO/builder) | `[repositories/developer-tools/builder.md](repositories/developer-tools/builder.md) | Done |
-| 40 | [withastro/astro](https://github.com/withastro/astro) | `[repositories/developer-tools/astro.md](repositories/developer-tools/astro.md) | Done |
+| 33 | [microsoft/vscode](https://github.com/microsoft/vscode) | [`repositories/developer-tools/vscode.md`](repositories/developer-tools/vscode.md) | Done |
+| 34 | [biomejs/biome](https://github.com/biomejs/biome) | [`repositories/developer-tools/biome.md`](repositories/developer-tools/biome.md) | Done |
+| 35 | [eslint/eslint](https://github.com/eslint/eslint) | [`repositories/developer-tools/eslint.md`](repositories/developer-tools/eslint.md) | Done |
+| 36 | [prettier/prettier](https://github.com/prettier/prettier) | [`repositories/developer-tools/prettier.md`](repositories/developer-tools/prettier.md) | Done |
+| 37 | [vercel/turborepo](https://github.com/vercel/turborepo) | [`repositories/developer-tools/turborepo.md`](repositories/developer-tools/turborepo.md) | Done |
+| 38 | [changesets/changesets](https://github.com/changesets/changesets) | [`repositories/developer-tools/changesets.md`](repositories/developer-tools/changesets.md) | Done |
+| 39 | [BuilderIO/builder](https://github.com/BuilderIO/builder) | [`repositories/developer-tools/builder.md`](repositories/developer-tools/builder.md) | Done |
+| 40 | [withastro/astro](https://github.com/withastro/astro) | [`repositories/developer-tools/astro.md`](repositories/developer-tools/astro.md) | Done |
 
 ## Synthesized guides
 
