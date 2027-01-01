@@ -80,11 +80,11 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 33 | [microsoft/vscode](https://github.com/microsoft/vscode) | `repositories/developer-tools/vscode.md` | Pending |
-| 34 | [biomejs/biome](https://github.com/biomejs/biome) | `repositories/developer-tools/biome.md` | Pending |
-| 35 | [eslint/eslint](https://github.com/eslint/eslint) | `repositories/developer-tools/eslint.md` | Pending |
-| 36 | [prettier/prettier](https://github.com/prettier/prettier) | `repositories/developer-tools/prettier.md` | Pending |
-| 37 | [vercel/turborepo](https://github.com/vercel/turborepo) | `repositories/developer-tools/turborepo.md` | Pending |
+| 33 | [microsoft/vscode](https://github.com/microsoft/vscode) | `[repositories/developer-tools/vscode.md](repositories/developer-tools/vscode.md) | Done |
+| 34 | [biomejs/biome](https://github.com/biomejs/biome) | `[repositories/developer-tools/biome.md](repositories/developer-tools/biome.md) | Done |
+| 35 | [eslint/eslint](https://github.com/eslint/eslint) | `[repositories/developer-tools/eslint.md](repositories/developer-tools/eslint.md) | Done |
+| 36 | [prettier/prettier](https://github.com/prettier/prettier) | `[repositories/developer-tools/prettier.md](repositories/developer-tools/prettier.md) | Done |
+| 37 | [vercel/turborepo](https://github.com/vercel/turborepo) | `[repositories/developer-tools/turborepo.md](repositories/developer-tools/turborepo.md) | Done |
 | 38 | [changesets/changesets](https://github.com/changesets/changesets) | `repositories/developer-tools/changesets.md` | Pending |
 | 39 | [BuilderIO/builder](https://github.com/BuilderIO/builder) | `repositories/developer-tools/builder.md` | Pending |
 | 40 | [withastro/astro](https://github.com/withastro/astro) | `repositories/developer-tools/astro.md` | Pending |
