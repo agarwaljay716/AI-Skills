@@ -58,10 +58,10 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 | 18 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | `[repositories/animation-3d/react-three-fiber.md](repositories/animation-3d/react-three-fiber.md) | Done |
 | 19 | [pmndrs/drei](https://github.com/pmndrs/drei) | `[repositories/animation-3d/drei.md](repositories/animation-3d/drei.md) | Done |
 | 20 | [pmndrs/zustand](https://github.com/pmndrs/zustand) | `[repositories/animation-3d/zustand.md](repositories/animation-3d/zustand.md) | Done |
-| 21 | [greensock/GSAP](https://github.com/greensock/GSAP) | `repositories/animation-3d/gsap.md` | Pending |
-| 22 | [three-types/three-ts-types](https://github.com/three-types/three-ts-types) | `repositories/animation-3d/three-ts-types.md` | Pending |
-| 23 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | `repositories/animation-3d/threejs.md` | Pending |
-| 24 | [locomotivemtl/locomotive-scroll](https://github.com/locomotivemtl/locomotive-scroll) | `repositories/animation-3d/locomotive-scroll.md` | Pending |
+| 21 | [greensock/GSAP](https://github.com/greensock/GSAP) | `[repositories/animation-3d/gsap.md](repositories/animation-3d/gsap.md) | Done |
+| 22 | [three-types/three-ts-types](https://github.com/three-types/three-ts-types) | `[repositories/animation-3d/three-ts-types.md](repositories/animation-3d/three-ts-types.md) | Done |
+| 23 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | `[repositories/animation-3d/threejs.md](repositories/animation-3d/threejs.md) | Done |
+| 24 | [locomotivemtl/locomotive-scroll](https://github.com/locomotivemtl/locomotive-scroll) | `[repositories/animation-3d/locomotive-scroll.md](repositories/animation-3d/locomotive-scroll.md) | Done |
 
 ### Backend engineering
 
