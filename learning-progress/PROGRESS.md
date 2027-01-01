@@ -17,7 +17,7 @@ Last updated: 2027-01-01
 | 1 | facebook/react, vercel/next.js, vitejs/vite, vuejs/core, sveltejs/svelte | 5/5 | 0/15 | 0 | Analyses complete |
 | 2 | remix-run/react-router, tailwindlabs/tailwindcss, shadcn-ui/ui, aceternity/ui (404), ibelick/motion-primitives | 5/5 (4 live + 1 documented 404) | 0/15 | 0 | Analyses complete |
 | 3 | radix-ui/primitives, saadeghi/daisyui, tremorlabs/tremor, mantinedev/mantine, ant-design/ant-design | 5/5 | 0/15 | 0 | Analyses complete |
-| 4 | nextui-org/nextui, motiondivision/motion, pmndrs/react-three-fiber, pmndrs/drei, pmndrs/zustand | 0/5 | — | — | Not started |
+| 4 | nextui-org/nextui (heroui-inc/heroui), motiondivision/motion, pmndrs/react-three-fiber, pmndrs/drei, pmndrs/zustand | 5/5 | 0/15 | 0 | Analyses complete |
 | 5 | greensock/GSAP, three-types/three-ts-types, mrdoob/three.js, locomotivemtl/locomotive-scroll + batch 4 spillover | 0/5 | — | — | Not started |
 | 6 | supabase/supabase, trpc/trpc, prisma/prisma, drizzle-team/drizzle-orm, fastify/fastify | 0/5 | — | — | Not started |
 | 7 | nestjs/nest, strapi/strapi, hasura/graphql-engine + synthesis | 0/5 | — | — | Not started |

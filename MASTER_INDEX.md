@@ -48,16 +48,16 @@ The lookup table for agents and engineers. Start with [`AGENT_INSTRUCTIONS.md`](
 | 13 | [tremorlabs/tremor](https://github.com/tremorlabs/tremor) | `[repositories/ui-ux/tremor.md](repositories/ui-ux/tremor.md) | Pending |
 | 14 | [mantinedev/mantine](https://github.com/mantinedev/mantine) | `[repositories/ui-ux/mantine.md](repositories/ui-ux/mantine.md) | Pending |
 | 15 | [ant-design/ant-design](https://github.com/ant-design/ant-design) | `[repositories/ui-ux/ant-design.md](repositories/ui-ux/ant-design.md) | Pending |
-| 16 | [nextui-org/nextui](https://github.com/nextui-org/nextui) | `repositories/ui-ux/nextui.md` | Pending |
+| 16 | [nextui-org/nextui](https://github.com/nextui-org/nextui) | `[repositories/ui-ux/nextui.md](repositories/ui-ux/nextui.md) | Done |
 
 ### Animation and 3D engineering
 
 | # | Repository | Analysis | Status |
 | --- | --- | --- | --- |
-| 17 | [motiondivision/motion](https://github.com/motiondivision/motion) | `repositories/animation-3d/motion.md` | Pending |
-| 18 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | `repositories/animation-3d/react-three-fiber.md` | Pending |
-| 19 | [pmndrs/drei](https://github.com/pmndrs/drei) | `repositories/animation-3d/drei.md` | Pending |
-| 20 | [pmndrs/zustand](https://github.com/pmndrs/zustand) | `repositories/animation-3d/zustand.md` | Pending |
+| 17 | [motiondivision/motion](https://github.com/motiondivision/motion) | `[repositories/animation-3d/motion.md](repositories/animation-3d/motion.md) | Done |
+| 18 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | `[repositories/animation-3d/react-three-fiber.md](repositories/animation-3d/react-three-fiber.md) | Done |
+| 19 | [pmndrs/drei](https://github.com/pmndrs/drei) | `[repositories/animation-3d/drei.md](repositories/animation-3d/drei.md) | Done |
+| 20 | [pmndrs/zustand](https://github.com/pmndrs/zustand) | `[repositories/animation-3d/zustand.md](repositories/animation-3d/zustand.md) | Done |
 | 21 | [greensock/GSAP](https://github.com/greensock/GSAP) | `repositories/animation-3d/gsap.md` | Pending |
 | 22 | [three-types/three-ts-types](https://github.com/three-types/three-ts-types) | `repositories/animation-3d/three-ts-types.md` | Pending |
 | 23 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | `repositories/animation-3d/threejs.md` | Pending |
